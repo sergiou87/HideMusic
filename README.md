@@ -117,7 +117,6 @@ HideMusic/
 - **Target Platform**: Symbian S60 v0.9
 - **Programming Language**: C++ (Symbian C++)
 - **Target Path**: `\system\apps\HideMusic`
-- **UID**: `0x0481A49D`
 - **Music Folder**: Hard-coded to scan `E:\Music\` directory
 
 ## Limitations
