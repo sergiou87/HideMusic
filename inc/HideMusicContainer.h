@@ -6,7 +6,7 @@
  *  Description:
  *     Declares container control for application.
  *  Version  :
- *  Copyright: No hay xD
+ *  Copyright: MIT License - see LICENSE file
  * ============================================================================
  */
 

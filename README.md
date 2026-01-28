@@ -147,4 +147,4 @@ Special thanks to chili_fi!
 
 ## License
 
-No formal license specified ("No hay xD" - Spanish for "There isn't any, lol")
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
