@@ -6,7 +6,7 @@
  *  Description:
  *     Declares UI class for application.
  *  Version  :
- *  Copyright: No hay xD
+ *  Copyright: MIT License - see LICENSE file
  * ============================================================================
  */
 
