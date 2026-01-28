@@ -39,11 +39,9 @@ When you open the Music Player after using HideMusic, it will only scan the visi
 
 ## Screenshots
 
-![HideMusic Main Screen](screenshots/screenshot1.jpg)
-*Main screen showing folder selection*
-
-![HideMusic Menu](screenshots/screenshot2.jpg)
-*Application menu with options*
+| ![HideMusic Main Screen](screenshots/screenshot1.jpg) | ![HideMusic Menu](screenshots/screenshot2.jpg) |
+|:---:|:---:|
+| *Main screen showing folder selection* | *Application menu with options* |
 
 ## Building from Source
 
