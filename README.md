@@ -45,11 +45,6 @@ When you open the Music Player after using HideMusic, it will only scan the visi
 ![HideMusic Menu](screenshots/screenshot2.jpg)
 *Application menu with options*
 
-> **Note**: Screenshot files are not yet included in this repository. To add them:
-> - Download from: https://1drv.ms/i/c/7a27777ba51b6978/IQB4aRule3cnIIB6LiUAAAAAAalI-HxYR-KUjUUkiPoEXu4?e=eMHlsc
-> - Download from: https://1drv.ms/i/c/7a27777ba51b6978/IQB4aRule3cnIIB6LSUAAAAAAXEPLAOJO8HhJ4lDuVk-uQ0?e=bHglOW
-> - Save them to the `screenshots/` directory as `screenshot1.jpg` and `screenshot2.jpg`
-
 ## Building from Source
 
 ### Prerequisites
